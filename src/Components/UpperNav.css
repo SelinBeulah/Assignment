@@ -1,0 +1,41 @@
+.upper-nav-container {
+    background-color: #43474714;
+    /* border: 1px solid black; */
+    height: 70px;
+    padding: 12px 0;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: center;
+  }
+  
+  .upper-nav-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 0 20px;
+  }
+  
+  .upper-nav-icon {
+    color: #0a5c5c;
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+  }
+  
+  .upper-nav-link {
+    margin-top: 10px;
+    color: #0a5c5c;
+    text-decoration: underline;
+    font-size: 17px;
+    font-weight: 200;
+  }
+  
+  @media (max-width: 768px) {
+    .upper-nav-link {
+      font-size: 12px;
+    }
+    
+    .upper-nav-content {
+      gap: 6px;
+    }
+}
